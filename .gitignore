@@ -1,0 +1,31 @@
+# House of Mice port (release repository). The original HD 1.0.3 assets are included (Original/HD_1.0.3); the
+# original executable, its signing entitlements and the other builds are not.
+/Original/*
+!/Original/HD_1.0.3/
+/Original/HD_1.0.3/HouseOfMiceiPad
+/Original/HD_1.0.3/*Entitlements.plist
+# Converted assets and icons made from the original (Tools/prepare_assets.py, Tools/prepare_icons.py)
+/Port/HouseOfMice/Content/hom/
+/Port/HouseOfMice/icons/
+# Fonts: only the ones the Axmol template ships may be committed; Apple's are not redistributable
+*.ttf
+*.ttc
+*.otf
+# Build output and packages
+/Port/build*/
+/Port/out/
+/Port/dist/
+/Port/HouseOfMice/run.bat
+/Port/HouseOfMice/run.bat.txt
+__pycache__/
+*.pyc
+# Axmol 2.11.5 is not part of this repository (see Vendor/README.md)
+/Vendor/*
+!/Vendor/README.md
+/Port/HouseOfMice/axmol/
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

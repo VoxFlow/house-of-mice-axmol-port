@@ -1,0 +1,15 @@
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+gradlew text eol=lf
+*.sh text eol=lf
+*.png binary
+*.ico binary
+*.jar binary
+*.keystore binary
+# Vendored sources keep their bytes as committed: the game's Box2D copy differs from upstream only as listed in
+# third_party/Box2D_2_1_2/HOM_DEVIATIONS.md
+Port/HouseOfMice/third_party/** -text
+# The original game's assets stay byte for byte as shipped (ORIGINAL_MANIFEST.sha256 checks them)
+Original/** -text

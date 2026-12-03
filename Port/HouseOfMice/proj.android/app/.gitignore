@@ -1,0 +1,5 @@
+/build
+/.externalNativeBuild
+/.cxx
+# Axmol generates it at configure time (3rdparty/CMakeLists.txt configure_file of SharedLoader.java.in)
+/src/dev/axmol/lib/

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" orientation="orthogonal" width="10" height="15" tilewidth="32" tileheight="32">
+ <tileset firstgid="1" name="tile_0001" tilewidth="32" tileheight="32">
+  <image source="tile_0001.jpg"/>
+ </tileset>
+ <layer name="Tile Layer 1" width="10" height="15">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAACw3Q2UEBAAAAUJJzC0Vii0RiC0S0hSNiC1Rki0qhLbqPKXofb4EXDAQCO4TYJUyEKDHiJEiyxz4p0hyQ4ZAsOY7Ic0yBIieUOKVMhSo16pzRoMk5Ldpc0KFLjz6XDBhyxYgxE6bMuOaGW+YsuGPJPQ88suKJZ9Zs2PLCK2+888EnX3zzwy9/BIP+CLFLmAhRYsRJkGSPfVKkOSDDIVlyHJHnmAJFTihxSpkKVWrUOaNBk3NatLmgQ5cefS4ZMOSKEWMmTJlxzQ23zFlwx5J7HnhkxRPPrNmw5YV/ZN4OtlgCAAA=
+  </data>
+ </layer>
+</map>

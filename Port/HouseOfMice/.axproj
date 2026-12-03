@@ -1,0 +1,7 @@
+package_name=org.homport.houseofmice
+engine_version=2.11.5
+project_type=cpp
+# NDK r23d (engine default) is no longer downloadable from ci.android.com; r27d LTS also supports 16 KB pages
+ndk=r27d
+# API 23 (Android 6.0): native libraries load straight from the APK instead of a second copy extracted at install
+min_sdk=23
